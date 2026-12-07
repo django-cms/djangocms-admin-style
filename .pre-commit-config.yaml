@@ -34,14 +34,14 @@ repos:
       - id: codespell
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.3 # Use the desired Ruff version
+    rev: v0.17.6 # Use the desired Ruff version
     hooks:
       - id: ruff-check # For linting checks
         args: [--fix] # Optional: automatically fix fixable issues
       - id: ruff-format # For code formatting
 
   - repo: https://github.com/rstcheck/rstcheck
-    rev: v6.3.0
+    rev: v6.3.1
     hooks:
     - id: rstcheck
       additional_dependencies:
